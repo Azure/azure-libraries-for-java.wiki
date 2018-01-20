@@ -1,3 +1,3 @@
 ## Azure Libraries for Java
 
-- [Migrating modules to v2 runtime](migrate-v2-runtime/)
+- [Migrating modules to v2 runtime](../Upgrading-modules-to-v2-runtime)
