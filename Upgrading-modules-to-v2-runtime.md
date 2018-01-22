@@ -26,6 +26,8 @@ gulp codegen --projects storage  # specify the module you're actually regenerati
 - Replace `com.microsoft.azure` with `com.microsoft.azure.v2`
 - Replace `com.microsoft.rest` with `com.microsoft.rest.v2`
 - Replace `rx.` with `io.reactivex.` for RxJava2
+- Replace `Func0` with `Callable`, `Func1` with `Function`, `Action0` with `Action`, `Action1` with `Consumer`, etc.
+  - There will still be a substantial amount of manual fixup to do for the anonymous classes passed to Rx operators.
 
 **At this point it's a good idea to create another branch and PR the following steps to it so that the meaningful manual changes are separate from the enormous batch changes that happen from moving and regenerating.**
 
