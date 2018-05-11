@@ -1,5 +1,7 @@
 ## Upgrading modules to v2 runtime
 
+Note that this guide is based on the state of the repository in https://github.com/Azure/azure-libraries-for-java/tree/v2-resources.
+
 1. Update the pom files.
 - Go to the parent pom.xml and comment the module element for your module back in.
 - In the child module, update the parent element to use the groupId `com.microsoft.azure.v2` and version `2.0.0-SNAPSHOT`.
